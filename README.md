@@ -1,4 +1,6 @@
 # ทําการ์ดส่งอาจารย์
 ## การ์ดใบที่1
  <img width="590" height="944" alt="นักหลบ" src="https://github.com/user-attachments/assets/5767d49e-2810-4df3-9ef8-81252134953f" />
-
+ 
+## การ์ดใบที่2
+<img width="531" height="944" alt="ผู้พิทักน์พี" src="https://github.com/user-attachments/assets/6b0f8ae6-ad61-495e-8281-bde4c82e2fa3" />
