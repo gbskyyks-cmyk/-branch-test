@@ -7,3 +7,7 @@
 
 ## การ์ดใบที่3
 <img width="532" height="945" alt="นักซ่า" src="https://github.com/user-attachments/assets/b3a9a47f-7a8c-49c6-bae6-fd86cc610275" />
+
+## การ์ดใบที่4
+<img width="438" height="945" alt="เฟรม" src="https://github.com/user-attachments/assets/f7660180-9866-4208-8987-6eff65901afe" />
+
