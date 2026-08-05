@@ -4,3 +4,6 @@
  
 ## การ์ดใบที่2
 <img width="531" height="944" alt="ผู้พิทักน์พี" src="https://github.com/user-attachments/assets/6b0f8ae6-ad61-495e-8281-bde4c82e2fa3" />
+
+## การ์ดใบที่3
+<img width="532" height="945" alt="นักซ่า" src="https://github.com/user-attachments/assets/b3a9a47f-7a8c-49c6-bae6-fd86cc610275" />
