@@ -1,3 +1,4 @@
 # ทําการ์ดส่งอาจารย์
 ## การ์ดใบที่1
-<img width="105" height="70" alt="นักหลบ" src="https://github.com/user-attachments/assets/c1ffdde6-8e44-400c-b35e-551461cfeb8e" />
+ <img width="590" height="944" alt="นักหลบ" src="https://github.com/user-attachments/assets/5767d49e-2810-4df3-9ef8-81252134953f" />
+
