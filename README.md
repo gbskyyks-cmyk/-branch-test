@@ -12,6 +12,6 @@
 <img width="438" height="945" alt="เฟรม" src="https://github.com/user-attachments/assets/f7660180-9866-4208-8987-6eff65901afe" />
 
 ## การ์ดใบที่5
-<img width="438" height="945" alt="นักธนู" src="https://github.com/user-attachments/assets/b27736f6-05d0-4033-b881-582aaa3fdbf3" />
+<img width="531" height="944" alt="นักธนู" src="https://github.com/user-attachments/assets/a337b2cf-5cb8-47ac-a3ce-52af8e43aef3" />
 
 
